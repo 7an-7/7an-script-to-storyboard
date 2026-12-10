@@ -14,9 +14,9 @@
 帮我安装 GitHub 上的 script-to-storyboard 技能：https://github.com/7an-7/7an-script-to-storyboard
 ```
 
-1. [下载 Skill ZIP](https://github.com/7an-7/7an-script-to-storyboard/archive/refs/heads/main.zip)，解压并将文件夹重命名为 `script-to-storyboard`。保留 `SKILL.md` 和整个 `references/` 目录。
+1. [下载 Skill ZIP](https://github.com/7an-7/7an-script-to-storyboard/archive/refs/heads/main.zip)，解压并将文件夹重命名为 `script-to-storyboard`。`SKILL.md` 包含全部规则。
 2. 将这个文件夹放入你的 Agent 的项目或个人 Skills 目录。Codex、Cursor、GitHub Copilot、Gemini CLI 和 OpenCode 等可以使用项目内的 `.agents/skills/script-to-storyboard/`。Claude Code 可使用 `.claude/skills/script-to-storyboard/`。本机 Codex 若使用 `~/.codex/skills/`，也可继续用该位置。
-3. 如果你的 Agent 没有 Skills 目录，把 [SKILL.md](SKILL.md)、[体裁参考](references/genres.md)、[输出格式](references/output.md) 和原文一起上传。纯文本界面可以粘贴这些文件的正文，并标明文件名和原文边界。
+3. 普通聊天 Agent 可直接[下载单文件 SKILL.md](https://raw.githubusercontent.com/7an-7/7an-script-to-storyboard/main/SKILL.md)，与剧本一起上传。纯文本界面可粘贴技能全文，再另起一段标记「剧本原文」，并请 Agent 按技能说明处理。
 
 ### 如何调用
 
@@ -36,9 +36,9 @@ Copy and send this instruction to your agent.
 Install the script-to-storyboard skill from GitHub: https://github.com/7an-7/7an-script-to-storyboard
 ```
 
-1. [Download the skill ZIP](https://github.com/7an-7/7an-script-to-storyboard/archive/refs/heads/main.zip), extract it, and rename the folder to `script-to-storyboard`. Keep `SKILL.md` and the entire `references/` directory together.
+1. [Download the skill ZIP](https://github.com/7an-7/7an-script-to-storyboard/archive/refs/heads/main.zip), extract it, and rename the folder to `script-to-storyboard`. `SKILL.md` contains the complete instructions.
 2. Put the folder in your agent's project or personal skills directory. Codex, Cursor, GitHub Copilot, Gemini CLI, and OpenCode can use `.agents/skills/script-to-storyboard/` inside a project. For Claude Code, use `.claude/skills/script-to-storyboard/`. Existing Codex setups using `~/.codex/skills/` can keep that location.
-3. If your agent has no skills directory, upload [SKILL.md](SKILL.md), [the genre reference](references/genres.md), and [the output format](references/output.md) together with your source. In a text-only interface, paste the file contents with their filenames and clearly mark where the source text begins.
+3. For a general chat agent, [download the standalone SKILL.md](https://raw.githubusercontent.com/7an-7/7an-script-to-storyboard/main/SKILL.md) and upload it with your screenplay or story. In a text-only chat, paste the entire skill, label the source text in a separate section, and ask the agent to follow the skill instructions.
 
 ### How to invoke
 
