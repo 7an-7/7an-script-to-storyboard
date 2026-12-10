@@ -8,6 +8,12 @@
 
 ### 下载与安装
 
+复制下面这条指令，直接发给你的 Agent。
+
+```text
+帮我安装 GitHub 上的 script-to-storyboard 技能：https://github.com/7an-7/7an-script-to-storyboard
+```
+
 1. [下载 Skill ZIP](https://github.com/7an-7/7an-script-to-storyboard/archive/refs/heads/main.zip)，解压并将文件夹重命名为 `script-to-storyboard`。保留 `SKILL.md` 和整个 `references/` 目录。
 2. 将这个文件夹放入你的 Agent 的项目或个人 Skills 目录。Codex、Cursor、GitHub Copilot、Gemini CLI 和 OpenCode 等可以使用项目内的 `.agents/skills/script-to-storyboard/`。Claude Code 可使用 `.claude/skills/script-to-storyboard/`。本机 Codex 若使用 `~/.codex/skills/`，也可继续用该位置。
 3. 如果你的 Agent 没有 Skills 目录，把 [SKILL.md](SKILL.md)、[体裁参考](references/genres.md)、[输出格式](references/output.md) 和原文一起上传。纯文本界面可以粘贴这些文件的正文，并标明文件名和原文边界。
@@ -23,6 +29,12 @@
 This Agent Skill turns a screenplay or story into a video storyboard. By default, it produces a production settings card, a source-detail coverage checklist, a nine-column shot table, and two AI video prompts per shot in structured and natural-language formats.
 
 ### Download and install
+
+Copy and send this instruction to your agent.
+
+```text
+Install the script-to-storyboard skill from GitHub: https://github.com/7an-7/7an-script-to-storyboard
+```
 
 1. [Download the skill ZIP](https://github.com/7an-7/7an-script-to-storyboard/archive/refs/heads/main.zip), extract it, and rename the folder to `script-to-storyboard`. Keep `SKILL.md` and the entire `references/` directory together.
 2. Put the folder in your agent's project or personal skills directory. Codex, Cursor, GitHub Copilot, Gemini CLI, and OpenCode can use `.agents/skills/script-to-storyboard/` inside a project. For Claude Code, use `.claude/skills/script-to-storyboard/`. Existing Codex setups using `~/.codex/skills/` can keep that location.
