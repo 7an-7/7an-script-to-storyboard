@@ -6,6 +6,8 @@
 
 这个 Agent Skill 将剧本或故事原文转成视频分镜。默认交付设定卡、原文细节覆盖清单、九列分镜表，以及每镜两版 AI 视频提示词（结构化版和自然语言版）。
 
+分镜表按顺序包含**场次、镜号、时长（s）、景别、镜头、场景、运镜、画面内容、台词/音效**。
+
 ### 下载与安装
 
 复制下面这条指令，直接发给你的 Agent。
@@ -27,6 +29,8 @@
 ## English
 
 This Agent Skill turns a screenplay or story into a video storyboard. By default, it produces a production settings card, a source-detail coverage checklist, a nine-column shot table, and two AI video prompts per shot in structured and natural-language formats.
+
+The table columns are **Scene No., Shot No., Duration (s), Shot Size, Camera Setup, Setting, Camera Movement, On-Screen Action, and Dialogue/SFX**, in that order.
 
 ### Download and install
 
